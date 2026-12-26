@@ -1,0 +1,18 @@
+{
+  "name": "@paymug/plugin-apipay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Take Vietnamese bank transfers, confirmed by ApiPay.",
+  "license": "Apache-2.0",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "paymug": {
+    "id": "apipay",
+    "name": "ApiPay",
+    "kind": "payment",
+    "repository": "Paymug/plugin-apipay",
+    "paymug": ">=0.2.2",
+    "sdk": "^1.0.0"
+  }
+}
